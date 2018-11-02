@@ -1,7 +1,7 @@
 
-Features según historias de usuario correspondientes:
+#Features según historias de usuario correspondientes:
 
-Historia de usuario 1,9,15,16:
+Historia de usuario 1,9,15,16,27:
 
 * Sistema de amistad.
 
@@ -40,3 +40,11 @@ Historia de usuario 13,14,24,25:
 Historia de usuario 21:
 
 * Solicitud de Carpooling.
+
+Historia de usuario 26:
+
+* Portabilidad.
+
+Historia de usuario 29:
+
+* Optimizador de ruta.
