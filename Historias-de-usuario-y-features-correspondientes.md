@@ -45,7 +45,7 @@ Historia de usuario 26:
 
 * Portabilidad.
 
-Historia de usuario 5,6,29:
+Historia de usuario 5,6,28:
 
 * Optimizador de ruta.
 
@@ -73,13 +73,15 @@ Tareas:
 5. 
 - Opción de viaje con amigos.
 - Verificar amigos disponibles.
-- Crear opción para seleccionar amigos de amigos disponibles
+- Crear opción para seleccionar amigos de amigos disponibles.
 - Recalcular ruta según amigos seleccionados.
-- Notificar amigos del viaje en curso.
+- Optimizar ruta.
+- Notificar amigos seleccionados del viaje en curso.
 
 6. 
 - Opción de viaje sin desvíos.
 - Asignar usuarios en el camino al conductor.
+- Calcular camino más rápido.
 
 7.
 - Verificar cantidad de espacios disponibles del conductor.
@@ -138,6 +140,11 @@ Tareas:
 
 20.
 - Opción de modalidad de viaje con amigos, para usuario.
+- 
+
+21. 
+- Opción de activar/desactivar Carpooling.
+- Notificar al servidor cambio de estado del usuario.
 
 22.
 - Opción de seleccionar ubicación de residencia del usuario.
@@ -146,5 +153,15 @@ Tareas:
 23.
 - Vincular perfil de usuario con código de barras.
 
-27. (eliminar)
+24.
+- Opción de ingresar cuenta de Facebook.
+- Conectar con API de Facebook.
+- Vincular cuenta Facebook con perfil de usuario.
 
+25.
+- Guardar datos obtenidos (cuenta Facebook y código de barras) en base de datos.
+
+26. 
+- Implementar aplicación en Android.
+
+27. (eliminar)
