@@ -1,5 +1,5 @@
 
-#Features según historias de usuario correspondientes:
+Features según historias de usuario correspondientes:
 
 Historia de usuario 1,9,15,16,27:
 
