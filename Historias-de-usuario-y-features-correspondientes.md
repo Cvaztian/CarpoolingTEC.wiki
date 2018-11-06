@@ -67,7 +67,7 @@ Historia de usuario 5,6,19:
 
 * Modalidades de viaje.
 
-Historia de usuario 6,7:
+Historia de usuario 7:
 
 * Sistema de control de espacios.
 
