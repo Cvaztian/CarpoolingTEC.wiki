@@ -93,75 +93,70 @@ Tareas:
 - Mostrar ubicación de usuarios por recoger.
 - Reajustar ruta al ingresar nuevo usuario por recoger.
 
-
-9. (eliminar)
-  
-10.
+9.
 - Desencriptar código de barras del carné.
 - Buscar carné en base de datos.
 - Agregar usuario a lista de amigos.
 
-11. 
+10. 
 - Opción de seleccionar ubicación de residencia de conductor.
 - Vincular ubicación de residencia con perfil de conductor.
 
-12.
+11.
 - Vincular perfil de chofer con código de barras.
 
-13.
+12.
 - Opción de ingresar cuenta de LinkedIn.
 - Conectar con API de LinkedIn.
 - Vincular cuenta LinkedIn con perfil de conductor.
 
-14.
+13.
 - Guardar datos obtenidos (cuenta LinkedIn y código de barras) en base de datos.
 
-15.
+14.
 - Crear opción de visualización de amigos choferes.
 - Desplegar lista de amigos choferes.
 - Mostrar puntuación promedio por chofer.
 - Vincular perfil de usuario con amigos choferes.
 
-16. 
+15. 
 - Notificar usuario de que ha sido agregado como amigo
 - Actualizar choferes amigos
 
-17.
+16.
 - Calificar al chofer.
 - Promediar calificaciones.
 - Asignar calificación al chofer.
 
-18.
+17.
 - Mostrar la posición en tiempo real del conductor.  
 
-19.
+18.
 - Calcular ETA de llegada del chofer, hasta ser recogido.
 - Mostrar ETA
 
-20.
+19.
 - Opción de modalidad de viaje con amigos, para usuario.
 - 
 
-21. 
+20. 
 - Opción de activar/desactivar Carpooling.
 - Notificar al servidor cambio de estado del usuario.
 
-22.
+21.
 - Opción de seleccionar ubicación de residencia del usuario.
 - Vincular ubicación de residencia con perfil de usuario.
 
-23.
+22.
 - Vincular perfil de usuario con código de barras.
 
-24.
+23.
 - Opción de ingresar cuenta de Facebook.
 - Conectar con API de Facebook.
 - Vincular cuenta Facebook con perfil de usuario.
 
-25.
+24.
 - Guardar datos obtenidos (cuenta Facebook y código de barras) en base de datos.
 
-26. 
+25. 
 - Implementar aplicación en Android.
-
-27. (eliminar)
