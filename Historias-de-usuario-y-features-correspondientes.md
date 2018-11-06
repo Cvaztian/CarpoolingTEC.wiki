@@ -48,6 +48,8 @@ Historias de usuario:
 24. Yo como estudiante quiero registrarme en el sistema para que se guarden mis datos.
 
 25. Yo como estudiante quiero tener la aplicación en mi teléfono para tener facil acceso.
+
+26. Yo como conductor quiero ir siempre por la ruta más rápida para no perder tiempo.
  
 Features según historias de usuario correspondientes:
 
@@ -95,6 +97,6 @@ Historia de usuario 25:
 
 * Portabilidad.
 
-Historia de usuario 5,6:
+Historia de usuario 26:
 
 * Optimizador de ruta.
