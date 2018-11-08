@@ -77,7 +77,7 @@ Historia de usuario 8,17:
 
 * Sistema de control de usuarios en tiempo real.
 
-Historia de usuario 9,11,22:
+Historia de usuario 11,22:
 
 * Lectura de código de barras.
 
