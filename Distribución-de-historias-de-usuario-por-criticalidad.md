@@ -1,1 +1,1 @@
-.
+![](https://github.com/Cvaztian/CarpoolingTEC/blob/master/Distribucion%20de%20historias%20de%20usuario%20por%20criticalidad.JPG)
