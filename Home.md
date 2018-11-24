@@ -1,1 +1,1 @@
-CarpoolingTEC es un proyecto de dos aplicaciones con el fin de inventivar el carpooling entre los estudiantes. El mismo forma parte del curso de Algoritmos y estructuras de Datos I, de la carrera de Ingeniería en computadores del Instituto Tecnológico de Costa Rica.
+Welcome to the CarpoolingTEC wiki!
