@@ -25,7 +25,7 @@
 
 [Tomás] Lector de código de barras funcional.
 
-[Sebastián]
+[Sebastián] Investigación de Android Studio.
 
 [Todos]
 
@@ -36,7 +36,7 @@
 
 [Tomás] Pequeñas correcciones, mapa, establecer puntos predefinidos y animaciones básicas preliminares.
 
-[Sebastián]
+[Sebastián] Interfaz de DriverApp.
 
 [Todos]
 
@@ -47,7 +47,7 @@
 
 [Tomás] Animaciones funcionales.
 
-[Sebastián]
+[Sebastián] Registro por medio de LinkedIn.
 
 [Todos]
 
@@ -58,7 +58,7 @@
 
 [Tomás] Acomodo de wiki y javadoc.
 
-[Sebastián]
+[Sebastián] LinkedIn y documentación.
 
 [Todos]
 
@@ -69,7 +69,7 @@
 
 [Tomás] Acomodo y cargar imágenes a la wiki,...
 
-[Sebastián]
+[Sebastián] Sistema de registro por LinkedIn funcional.
 
 [Todos]
 
@@ -80,7 +80,7 @@
 
 [Tomás]
 
-[Sebastián]
+[Sebastián] Llorar.
 
 [Todos] Entrega parcial del proyecto.
 
@@ -91,6 +91,6 @@
 
 [Tomás]
 
-[Sebastián]
+[Sebastián] Llorar aún más.
 
 [Todos] Entrega final del proyecto y defensa.
