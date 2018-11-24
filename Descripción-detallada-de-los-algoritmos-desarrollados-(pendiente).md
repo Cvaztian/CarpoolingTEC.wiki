@@ -1,3 +1,4 @@
-# GestorRuta
-* rutaOptima(Graph graph, LinkedList< NodoMapa > ruta):
-skjskjdsklds
+# GestorRuta (identificación ruta óptima)
+** rutaOptima(Graph graph, LinkedList< NodoMapa > ruta):
+
+* Para la id
