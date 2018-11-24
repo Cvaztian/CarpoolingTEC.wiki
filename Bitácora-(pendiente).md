@@ -67,7 +67,7 @@
 
 [Kevin]
 
-[Tomás] 
+[Tomás] Acomodo y cargar imágenes a la wiki,...
 
 [Sebastián]
 
