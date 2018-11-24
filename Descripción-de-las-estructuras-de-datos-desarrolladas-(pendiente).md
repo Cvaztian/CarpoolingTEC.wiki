@@ -4,4 +4,4 @@ Dado a la complejidad e interpelaciones que un sistema de ubicación puede tener
 
 # Lista Simple
 
-Se implementa una LinkedList<NodoMapa>. Esta estructura de datos ya se encuentra implementada en la librería de java 'util'. Este a su vez se compone de nodos tipo NodoMapa, el cual posee como atributos: número de nodo (iD), duración respecto a nodo anterior en ruta, boolean para indicar parada para recoger estudiante y boolean para indicar si el carro debe efectuar la animación de dar vuelta. Esta es la lista que se comparten servidor-cliente (en formato JSON) para el análisis de rutas, optimización y graficación.
+Se implementa una LinkedList< NodoMapa >. Esta estructura de datos ya se encuentra implementada en la librería de java 'util'. Este a su vez se compone de nodos tipo NodoMapa, el cual posee como atributos: número de nodo (iD), duración respecto a nodo anterior en ruta, boolean para indicar parada para recoger estudiante y boolean para indicar si el carro debe efectuar la animación de dar vuelta. Esta es la lista que se comparten servidor-cliente (en formato JSON) para el análisis de rutas, optimización y graficación.
