@@ -21,7 +21,7 @@
 ### Martes 20 de noviembre del 2018
 [Fabián]
 
-[Kevin]
+[Kevin] Interfaz de StudentApp.
 
 [Tomás] Lector de código de barras funcional.
 
@@ -32,7 +32,7 @@
 ### Miércoles 21 de noviembre del 2018
 [Fabián]
 
-[Kevin]
+[Kevin] REST API.
 
 [Tomás] Pequeñas correcciones, mapa, establecer puntos predefinidos y animaciones básicas preliminares.
 
@@ -43,7 +43,7 @@
 ### Jueves 22 de noviembre del 2018
 [Fabián]
 
-[Kevin]
+[Kevin] REST API.
 
 [Tomás] Animaciones funcionales.
 
@@ -54,7 +54,7 @@
 ### Viernes 23 de noviembre del 2018
 [Fabián]
 
-[Kevin]
+[Kevin] Bases de datos y server.
 
 [Tomás] Acomodo de wiki y javadoc.
 
