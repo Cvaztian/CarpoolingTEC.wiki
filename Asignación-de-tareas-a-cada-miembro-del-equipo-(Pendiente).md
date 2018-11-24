@@ -105,6 +105,3 @@ Tareas:
 
 24.
 - Guardar datos obtenidos (cuenta Facebook y código de barras) en base de datos.
-
-25. 
-- Implementar aplicación en Android.
