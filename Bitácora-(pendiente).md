@@ -6,55 +6,91 @@
 
 # Lunes 5 de noviembre del 2018 
 [Fabián] Probar librería Graphstream.
+
 [Kevin] Distribución de historias de usuario por criticalidad y diagrama de clases.
+
 [Tomás] Identificación y organización de tareas según historias de usuario y su distribución por criticalidad.
 
 # Jueves 8 de noviembre del 2018
 [Todos] Asignación completa de tareas.
+
 [Kevin] Diagramas de secuencia.
+
 [Tomás] Diagrama de componentes y plan de iteraciones.
 
 # Martes 20 de noviembre del 2018
 [Fabián]
+
 [Kevin]
+
 [Tomás] Lector de código de barras funcional.
+
 [Sebastián]
+
 [Todos]
+
 # Miércoles 21 de noviembre del 2018
 [Fabián]
+
 [Kevin]
+
 [Tomás] Pequeñas correcciones, mapa, establecer puntos predefinidos y animaciones básicas preliminares.
+
 [Sebastián]
+
 [Todos]
+
 # Jueves 22 de noviembre del 2018
 [Fabián]
+
 [Kevin]
+
 [Tomás] Animaciones funcionales.
+
 [Sebastián]
+
 [Todos]
+
 # Viernes 23 de noviembre del 2018
 [Fabián]
+
 [Kevin]
+
 [Tomás] Acomodo de wiki y javadoc.
+
 [Sebastián]
+
 [Todos]
+
 # Sábado 24 de noviembre del 2018
 [Fabián]
+
 [Kevin]
+
 [Tomás] 
+
 [Sebastián]
+
 [Todos]
 
 # Domingo 25 de noviembre del 2018
 [Fabián]
+
 [Kevin]
+
 [Tomás]
+
 [Sebastián]
-[Todos]
+
+[Todos] Entrega parcial del proyecto.
 
 # Lunes 26 de noviembre del 2018
 [Fabián]
+
 [Kevin]
+
 [Tomás]
+
 [Sebastián]
-[Todos]
+
+[Todos] Entrega final del proyecto y defensa.
