@@ -1,4 +1,4 @@
-# Jueves 1 de noviembre del 2018
+### Jueves 1 de noviembre del 2018
 [Todos] Nos reunimos a crear el repositorio, realizar planificación, identificación de historias de usuario e identificación de features por historias de usuario.
 
 # Viernes 2 de noviembre del 2018
