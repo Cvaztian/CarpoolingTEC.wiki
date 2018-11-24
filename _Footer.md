@@ -1,1 +1,0 @@
-![](https://github.com/Cvaztian/CarpoolingTEC/blob/master/Diagrama%20de%20componentes.PNG)
