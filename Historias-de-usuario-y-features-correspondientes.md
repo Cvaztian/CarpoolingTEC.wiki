@@ -46,8 +46,6 @@ Historias de usuario:
 23. Yo como estudiante quiero registrarme mediante Facebook para ahorrarme tiempo.
 
 24. Yo como estudiante quiero registrarme en el sistema para que se guarden mis datos.
-
-25. Yo como estudiante quiero tener la aplicación en mi teléfono para tener fácil acceso.
  
 Features según historias de usuario correspondientes:
 
@@ -90,7 +88,3 @@ Historia de usuario 12,13,23,24:
 Historia de usuario 20:
 
 * Solicitud de Carpooling.
-
-Historia de usuario 25:
-
-* Portabilidad.
