@@ -53,5 +53,3 @@ Tercera iteración | 9, 3 y 1  |
 23. Yo como estudiante quiero registrarme mediante Facebook para ahorrarme tiempo.
 
 24. Yo como estudiante quiero registrarme en el sistema para que se guarden mis datos.
-
-25. Yo como estudiante quiero tener la aplicación en mi teléfono para tener fácil acceso.
