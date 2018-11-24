@@ -1,3 +1,3 @@
 # GestorRuta (identificación ruta óptima)
  * rutaOptima(Graph graph, LinkedList< NodoMapa > ruta): Para la identificación de la ruta más corta entre dos puntos, se proceden a analizar 3 casos según la ruta que recibe. Esta última debe contener mínimo 2 elementos: el primer elemento correspondiente al punto de partida, y el segundo elemento correspondiente al punto de destino:
-   * 1) Lista con menos de 2 elementos: 
+   1) Lista con menos de 2 elementos: 
