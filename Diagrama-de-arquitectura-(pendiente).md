@@ -1,1 +1,1 @@
-.
+![diagramaArquitectura](/Users/FabianCrawford/Desktop/Blank Diagram.pdf).
