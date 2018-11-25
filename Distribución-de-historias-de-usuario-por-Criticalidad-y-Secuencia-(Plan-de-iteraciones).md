@@ -8,8 +8,10 @@ A continuación el diagrama de criticalidad contra secuencia y plan de iteracion
 
 
 ## Plan de iteraciones según historias de usuario
-Iteraciones | Historias de usuario| 
-------------- | -------------  |
-Primera iteración |   12, 13, 23, 24, 11, 22, 10 ,21, 20, 5, 6, 19, 1, 9, 14, 15, 7, 8, 17, 4, 18, 2, 3, 16|
-Segunda iteración |    8, 6 y 2  | 
-Tercera iteración | 9, 3 y 1  |
+Iteraciones | Tiempo límite | Tareas de historias de usuario| 
+------------- | -------------  | -------------  |
+Primera iteración | 11/11/2018 |12, 13, 23, 24, 11, 22, 10 ,21, 20, 5, 6, 19, 1, 9, 14, 15, 7, 8, 17, 4, 18, 2, 3, 16|
+Segunda iteración | 16/11/2018 |12, 23, 10 ,21, 20, 5, 6, 1, 9, 14, 15, 8, 4, 18, 2|
+Tercera iteración | 20/11/2018 |12, 23, 5, 6, 1, 9, 14, 18, 2|
+Cuarta iteración | 22/11/2018 |5, 1, 9, 14, 18, 2|
+Quinta iteración | 23/11/2018 |5, 18|
