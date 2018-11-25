@@ -1,25 +1,26 @@
-### Jueves 1 de noviembre del 2018
+## Jueves 1 de noviembre del 2018
+
 * [Todos] Nos reunimos a crear el repositorio, realizar planificación, identificación de historias de usuario e identificación de features por historias de usuario.
 
-### Viernes 2 de noviembre del 2018
+## Viernes 2 de noviembre del 2018
 * [Todos] Asignación de tareas primitivas.
 
-### Lunes 5 de noviembre del 2018 
+## Lunes 5 de noviembre del 2018 
 * [Fabián] Probar librería Graphstream.
 
 * [Kevin] Distribución de historias de usuario por criticalidad y diagrama de clases.
 
 * [Tomás] Identificación y organización de tareas según historias de usuario y su distribución por criticalidad.
 
-### Jueves 8 de noviembre del 2018
+## Jueves 8 de noviembre del 2018
 * [Todos] Asignación completa de tareas.
 
 * [Kevin] Diagramas de secuencia.
 
 * [Tomás] Diagrama de componentes y plan de iteraciones.
 
-### Martes 20 de noviembre del 2018
-* [Fabián]
+## Martes 20 de noviembre del 2018
+* [Fabián] Desarrollo de mapa en IntelliJ
 
 * [Kevin] Interfaz de StudentApp.
 
@@ -27,10 +28,8 @@
 
 * [Sebastián] Investigación de Android Studio.
 
-* [Todos]
-
 ### Miércoles 21 de noviembre del 2018
-* [Fabián]
+* [Fabián] 
 
 * [Kevin] REST API.
 
@@ -38,7 +37,7 @@
 
 * [Sebastián] Interfaz de DriverApp.
 
-* [Todos]
+* [Todos] Reunión en casa de Sebas.
 
 ### Jueves 22 de noviembre del 2018
 * [Fabián]
