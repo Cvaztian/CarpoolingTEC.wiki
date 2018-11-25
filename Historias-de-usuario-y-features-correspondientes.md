@@ -1,4 +1,4 @@
-Historias de usuario:
+## Historias de usuario:
 1. Yo como conductor quiero poder ver mi lista de amistades con sus calificaciones promedio en la app para ver a quién puedo recoger a continuación.
 
 2. Yo como conductor quiero poder saber mi calificación promedio para saber si tengo que mejorar.
@@ -47,7 +47,7 @@ Historias de usuario:
 
 24. Yo como estudiante quiero registrarme en el sistema para que se guarden mis datos.
  
-Features según historias de usuario correspondientes:
+## Features según historias de usuario correspondientes:
 
 Historia de usuario 1, 9, 14, 15:
 
