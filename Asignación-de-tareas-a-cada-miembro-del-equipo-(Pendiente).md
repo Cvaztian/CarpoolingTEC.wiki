@@ -1,7 +1,7 @@
 Tareas:
 
 1. 
-- Crear opción de visualización de amigos usuarios.
+- Crear opción de visualización de amigos usuarios. 
 - Desplegar lista de amigos usuarios.
 - Mostrar puntuación promedio por usuario.
 - Vincular perfil de chofer con amigos usuarios.
