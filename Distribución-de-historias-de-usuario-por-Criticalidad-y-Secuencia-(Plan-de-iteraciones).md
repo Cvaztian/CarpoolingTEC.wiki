@@ -10,6 +10,7 @@ A continuación el diagrama de criticalidad contra secuencia y plan de iteracion
 ## Plan de iteraciones según historias de usuario
 Iteraciones | Historias de usuario| 
 ------------- | -------------  |
-Primera iteración |   12, 13, 23, 24, 11, 22, 10 , 21    |
+Primera iteración |   12, 13, 23, 24, 11, 22, 10 ,21
+20    |
 Segunda iteración |    8, 6 y 2  | 
 Tercera iteración | 9, 3 y 1  |
