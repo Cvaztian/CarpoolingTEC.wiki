@@ -1,1 +1,1 @@
-![diagramaArquitectura](/Users/FabianCrawford/Desktop/Blank Diagram.pdf).
+![diagramaArquitectura](/Users/FabianCrawford/Desktop/Captura de pantalla 2018-11-24 a la(s) 21.42.27.png)
