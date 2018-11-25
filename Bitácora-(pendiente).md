@@ -1,96 +1,96 @@
 ### Jueves 1 de noviembre del 2018
-[Todos] Nos reunimos a crear el repositorio, realizar planificación, identificación de historias de usuario e identificación de features por historias de usuario.
+* [Todos] Nos reunimos a crear el repositorio, realizar planificación, identificación de historias de usuario e identificación de features por historias de usuario.
 
 ### Viernes 2 de noviembre del 2018
-[Todos] Asignación de tareas primitivas.
+* [Todos] Asignación de tareas primitivas.
 
 ### Lunes 5 de noviembre del 2018 
-[Fabián] Probar librería Graphstream.
+* [Fabián] Probar librería Graphstream.
 
-[Kevin] Distribución de historias de usuario por criticalidad y diagrama de clases.
+* [Kevin] Distribución de historias de usuario por criticalidad y diagrama de clases.
 
-[Tomás] Identificación y organización de tareas según historias de usuario y su distribución por criticalidad.
+* [Tomás] Identificación y organización de tareas según historias de usuario y su distribución por criticalidad.
 
 ### Jueves 8 de noviembre del 2018
-[Todos] Asignación completa de tareas.
+* [Todos] Asignación completa de tareas.
 
-[Kevin] Diagramas de secuencia.
+* [Kevin] Diagramas de secuencia.
 
-[Tomás] Diagrama de componentes y plan de iteraciones.
+* [Tomás] Diagrama de componentes y plan de iteraciones.
 
 ### Martes 20 de noviembre del 2018
-[Fabián]
+* [Fabián]
 
-[Kevin] Interfaz de StudentApp.
+* [Kevin] Interfaz de StudentApp.
 
-[Tomás] Lector de código de barras funcional.
+* [Tomás] Lector de código de barras funcional.
 
-[Sebastián] Investigación de Android Studio.
+* [Sebastián] Investigación de Android Studio.
 
-[Todos]
+* [Todos]
 
 ### Miércoles 21 de noviembre del 2018
-[Fabián]
+* [Fabián]
 
-[Kevin] REST API.
+* [Kevin] REST API.
 
-[Tomás] Pequeñas correcciones, mapa, establecer puntos predefinidos y animaciones básicas preliminares.
+* [Tomás] Pequeñas correcciones, mapa, establecer puntos predefinidos y animaciones básicas preliminares.
 
-[Sebastián] Interfaz de DriverApp.
+* [Sebastián] Interfaz de DriverApp.
 
-[Todos]
+* [Todos]
 
 ### Jueves 22 de noviembre del 2018
-[Fabián]
+* [Fabián]
 
-[Kevin] REST API.
+* [Kevin] REST API.
 
-[Tomás] Animaciones funcionales.
+* [Tomás] Animaciones funcionales.
 
-[Sebastián] Registro por medio de LinkedIn.
+* [Sebastián] Registro por medio de LinkedIn.
 
-[Todos]
+* [Todos]
 
 ### Viernes 23 de noviembre del 2018
-[Fabián]
+* [Fabián]
 
-[Kevin] Bases de datos y server.
+* [Kevin] Bases de datos y server.
 
-[Tomás] Acomodo de wiki y javadoc.
+* [Tomás] Acomodo de wiki y javadoc.
 
-[Sebastián] LinkedIn y documentación.
+* [Sebastián] LinkedIn y documentación.
 
-[Todos]
+* [Todos]
 
 ### Sábado 24 de noviembre del 2018
-[Fabián]
+* [Fabián]
 
-[Kevin]
+* [Kevin]
 
-[Tomás] Acomodo y cargar imágenes a la wiki,...
+* [Tomás] Acomodo y cargar imágenes a la wiki,...
 
-[Sebastián] Sistema de registro por LinkedIn funcional.
+* [Sebastián] Sistema de registro por LinkedIn funcional.
 
-[Todos]
+* [Todos]
 
 ### Domingo 25 de noviembre del 2018
-[Fabián]
+* [Fabián]
 
-[Kevin]
+* [Kevin]
 
-[Tomás]
+* [Tomás]
 
-[Sebastián] Llorar.
+* [Sebastián] Llorar.
 
-[Todos] Entrega parcial del proyecto.
+* [Todos] Entrega parcial del proyecto.
 
 ### Lunes 26 de noviembre del 2018
-[Fabián]
+* [Fabián]
 
-[Kevin]
+* [Kevin]
 
-[Tomás]
+* [Tomás]
 
-[Sebastián] Llorar aún más.
+* [Sebastián] Llorar aún más.
 
-[Todos] Entrega final del proyecto y defensa.
+* [Todos] Entrega final del proyecto y defensa.
