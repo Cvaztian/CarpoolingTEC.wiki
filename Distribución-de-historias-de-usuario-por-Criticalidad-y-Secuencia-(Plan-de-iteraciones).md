@@ -4,7 +4,7 @@ A continuación el diagrama de criticalidad contra secuencia y plan de iteracion
 
 
 
-![diagramaCriticalidadSecuencia](https://github.com/Cvaztian/CarpoolingTEC/blob/master/IMG-0296.JPG)
+![diagramaCriticalidadSecuencia](https://github.com/Cvaztian/CarpoolingTEC/blob/master/22871.jpg)
 
 
 ## Plan de iteraciones según historias de usuario
