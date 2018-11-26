@@ -71,7 +71,7 @@
 
 * [Tomás] Acomodo y cargar imágenes a la wiki,...
 
-* [Sebastián] Estructura DriverApp
+* [Sebastián] Estructura DriverApp, con registro efectivo por LinkedIn.
 
 * [Todos]
 
@@ -82,17 +82,9 @@
 
 * [Tomás] Logica en interfaz
 
-* [Sebastián] More LinkedIn
+* [Sebastián] Calificación de usuarios, opciones de viaje y amistades.
 
 * [Todos] Entrega parcial del proyecto.
 
 ## Lunes 26 de noviembre del 2018
-* [Fabián] 
-
-* [Kevin]
-
-* [Tomás]
-
-* [Sebastián] Llorar aún más.
-
 * [Todos] Entrega final del proyecto y defensa.
