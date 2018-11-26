@@ -64,27 +64,27 @@
 ### Sábado 24 de noviembre del 2018
 * [Fabián]
 
-* [Kevin]
+* [Kevin] Union de bases de datos, logica de grafos y logica de app
 
 * [Tomás] Acomodo y cargar imágenes a la wiki,...
 
-* [Sebastián] Sistema de registro por LinkedIn funcional.
+* [Sebastián] Estructura DriverApp
 
 * [Todos]
 
 ### Domingo 25 de noviembre del 2018
-* [Fabián]
+* [Fabián] Rezando por el proyecto
 
-* [Kevin]
+* [Kevin] Sistema de amistad y sistema de rating
 
-* [Tomás]
+* [Tomás] Logica en interfaz
 
-* [Sebastián] Llorar.
+* [Sebastián] More LinkedIn
 
 * [Todos] Entrega parcial del proyecto.
 
 ### Lunes 26 de noviembre del 2018
-* [Fabián]
+* [Fabián] 
 
 * [Kevin]
 
