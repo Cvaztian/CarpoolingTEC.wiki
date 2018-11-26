@@ -19,6 +19,9 @@
 
 * [Tomás] Diagrama de componentes y plan de iteraciones.
 
+## Viernes 9 - lunes 12 de noviembre del 2018
+* [Todos] Salvando el semestre (?
+
 ## Martes 20 de noviembre del 2018
 * [Fabián] Desarrollo de mapa en IntelliJ
 
@@ -28,7 +31,7 @@
 
 * [Sebastián] Investigación de Android Studio.
 
-### Miércoles 21 de noviembre del 2018
+## Miércoles 21 de noviembre del 2018
 * [Fabián] 
 
 * [Kevin] REST API.
@@ -39,7 +42,7 @@
 
 * [Todos] Reunión en casa de Sebas.
 
-### Jueves 22 de noviembre del 2018
+## Jueves 22 de noviembre del 2018
 * [Fabián]
 
 * [Kevin] REST API.
@@ -50,7 +53,7 @@
 
 * [Todos]
 
-### Viernes 23 de noviembre del 2018
+## Viernes 23 de noviembre del 2018
 * [Fabián]
 
 * [Kevin] Bases de datos y server.
@@ -61,7 +64,7 @@
 
 * [Todos]
 
-### Sábado 24 de noviembre del 2018
+## Sábado 24 de noviembre del 2018
 * [Fabián]
 
 * [Kevin] Union de bases de datos, logica de grafos y logica de app
@@ -72,7 +75,7 @@
 
 * [Todos]
 
-### Domingo 25 de noviembre del 2018
+## Domingo 25 de noviembre del 2018
 * [Fabián] Rezando por el proyecto
 
 * [Kevin] Sistema de amistad y sistema de rating
@@ -83,7 +86,7 @@
 
 * [Todos] Entrega parcial del proyecto.
 
-### Lunes 26 de noviembre del 2018
+## Lunes 26 de noviembre del 2018
 * [Fabián] 
 
 * [Kevin]
