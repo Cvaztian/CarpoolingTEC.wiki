@@ -32,7 +32,7 @@
 * [Sebastián] Investigación de Android Studio.
 
 ## Miércoles 21 de noviembre del 2018
-* [Fabián] 
+* [Fabián] Generación de grafos.
 
 * [Kevin] REST API.
 
@@ -43,7 +43,7 @@
 * [Todos] Reunión en casa de Sebas.
 
 ## Jueves 22 de noviembre del 2018
-* [Fabián]
+* [Fabián] Generación de rutas con o sin amigos.
 
 * [Kevin] REST API.
 
@@ -51,10 +51,8 @@
 
 * [Sebastián] Registro por medio de LinkedIn.
 
-* [Todos]
-
 ## Viernes 23 de noviembre del 2018
-* [Fabián]
+* [Fabián] Optimización de rutas.
 
 * [Kevin] Bases de datos y server.
 
@@ -62,18 +60,14 @@
 
 * [Sebastián] LinkedIn y documentación.
 
-* [Todos]
-
 ## Sábado 24 de noviembre del 2018
-* [Fabián]
+* [Fabián] Revisión de diagramas y documentación.
 
 * [Kevin] Union de bases de datos, logica de grafos y logica de app
 
 * [Tomás] Acomodo y cargar imágenes a la wiki,...
 
 * [Sebastián] Estructura DriverApp, con registro efectivo por LinkedIn.
-
-* [Todos]
 
 ## Domingo 25 de noviembre del 2018
 * [Fabián] Rezando por el proyecto
